@@ -3,7 +3,7 @@
 
 #include "syntaxtheme.h"
 
-using cutefish::ui::Color;
+using dot::ui::Color;
 
 struct Palette
 {

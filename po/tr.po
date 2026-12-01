@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: cutefish-text-editor\n"
-"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"Project-Id-Version: dot-text-editor\n"
+"Report-Msgid-Bugs-To: https://github.com/dot-linux\n"
 "POT-Creation-Date: 2026-11-18 15:15+0800\n"
 "PO-Revision-Date: 2026-11-29 12:00+0800\n"
 "Last-Translator: \n"
@@ -169,7 +169,7 @@ msgstr "Sil"
 msgid "Select All"
 msgstr "Tümünü Seç"
 
-#: src/editorwindow.cpp cutefish-text-editor.desktop
+#: src/editorwindow.cpp dot-text-editor.desktop
 msgid "Text Editor"
 msgstr "Metin Düzenleyici"
 
@@ -205,7 +205,7 @@ msgstr "Dosya"
 msgid "New Tab"
 msgstr "Yeni Sekme"
 
-#: src/editorwindow.cpp cutefish-text-editor.desktop
+#: src/editorwindow.cpp dot-text-editor.desktop
 msgid "New Window"
 msgstr "Yeni Pencere"
 
@@ -686,10 +686,10 @@ msgstr "Vietnamca (Windows-1258)"
 msgid "Thai (Windows-874)"
 msgstr "Tayca (Windows-874)"
 
-#: cutefish-text-editor.desktop
+#: dot-text-editor.desktop
 msgid "Edit plain text files"
 msgstr "Düz metin dosyalarını düzenleyin"
 
-#: cutefish-text-editor.desktop
+#: dot-text-editor.desktop
 msgid "Text;Editor;Plain;Notes;Code;"
 msgstr "Metin;Düzenleyici;Düz;Notlar;Kod;"

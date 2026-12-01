@@ -23,13 +23,13 @@
 
 #include <cmath>
 
-using namespace cutefish::ui;
+using namespace dot::ui;
 using namespace std::chrono_literals;
-using cutefish::i18n::format;
-using cutefish::i18n::tr;
-using cutefish::i18n::trn;
-using cutefish::i18n::trNoop;
-namespace strings = cutefish::base::strings;
+using dot::i18n::format;
+using dot::i18n::tr;
+using dot::i18n::trn;
+using dot::i18n::trNoop;
+namespace strings = dot::base::strings;
 
 static const char *const lineEndingShortNames[] = {"LF", "CRLF", "CR"};
 

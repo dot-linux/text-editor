@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: cutefish-text-editor\n"
-"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"Project-Id-Version: dot-text-editor\n"
+"Report-Msgid-Bugs-To: https://github.com/dot-linux\n"
 "POT-Creation-Date: 2026-11-18 15:15+0800\n"
 "PO-Revision-Date: 2026-11-13 15:22+0800\n"
 "Last-Translator: \n"
@@ -169,7 +169,7 @@ msgstr "Supprimer"
 msgid "Select All"
 msgstr "Tout sélectionner"
 
-#: src/editorwindow.cpp cutefish-text-editor.desktop
+#: src/editorwindow.cpp dot-text-editor.desktop
 msgid "Text Editor"
 msgstr "Éditeur de texte"
 
@@ -205,7 +205,7 @@ msgstr "Fichier"
 msgid "New Tab"
 msgstr "Nouvel onglet"
 
-#: src/editorwindow.cpp cutefish-text-editor.desktop
+#: src/editorwindow.cpp dot-text-editor.desktop
 msgid "New Window"
 msgstr "Nouvelle fenêtre"
 
@@ -686,10 +686,10 @@ msgstr "Vietnamien (Windows-1258)"
 msgid "Thai (Windows-874)"
 msgstr "Thaï (Windows-874)"
 
-#: cutefish-text-editor.desktop
+#: dot-text-editor.desktop
 msgid "Edit plain text files"
 msgstr "Modifier des fichiers texte brut"
 
-#: cutefish-text-editor.desktop
+#: dot-text-editor.desktop
 msgid "Text;Editor;Plain;Notes;Code;"
 msgstr "Texte;Éditeur;Brut;Notes;Code;Text;Editor;"

@@ -230,32 +230,32 @@ public:
 
     static void setRecentFilesHook(std::function<void(const std::string &)> hook);
 
-    cutefish::base::Signal<> titleChanged;
-    cutefish::base::Signal<> filePathChanged;
-    cutefish::base::Signal<> modifiedChanged;
-    cutefish::base::Signal<> loadingChanged;
-    cutefish::base::Signal<> loadProgressChanged;
-    cutefish::base::Signal<> lockedChanged;
-    cutefish::base::Signal<> writableChanged;
-    cutefish::base::Signal<> encodingChanged;
-    cutefish::base::Signal<> lineEndingChanged;
-    cutefish::base::Signal<> languageChanged;
-    cutefish::base::Signal<> largeChanged;
-    cutefish::base::Signal<> indentationChanged;
-    cutefish::base::Signal<> undoChanged;
-    cutefish::base::Signal<> cursorChanged;
-    cutefish::base::Signal<> noticeChanged;
-    cutefish::base::Signal<> searchChanged;
-    cutefish::base::Signal<> matchesChanged;
+    dot::base::Signal<> titleChanged;
+    dot::base::Signal<> filePathChanged;
+    dot::base::Signal<> modifiedChanged;
+    dot::base::Signal<> loadingChanged;
+    dot::base::Signal<> loadProgressChanged;
+    dot::base::Signal<> lockedChanged;
+    dot::base::Signal<> writableChanged;
+    dot::base::Signal<> encodingChanged;
+    dot::base::Signal<> lineEndingChanged;
+    dot::base::Signal<> languageChanged;
+    dot::base::Signal<> largeChanged;
+    dot::base::Signal<> indentationChanged;
+    dot::base::Signal<> undoChanged;
+    dot::base::Signal<> cursorChanged;
+    dot::base::Signal<> noticeChanged;
+    dot::base::Signal<> searchChanged;
+    dot::base::Signal<> matchesChanged;
     // Lines [line, line + removed) became [line, line + added).
-    cutefish::base::Signal<int, int, int> linesChanged;
-    cutefish::base::Signal<> contentsChanged;
+    dot::base::Signal<int, int, int> linesChanged;
+    dot::base::Signal<> contentsChanged;
     // The entering highlight state of lines [first, last] changed.
-    cutefish::base::Signal<int, int> syntaxChanged;
+    dot::base::Signal<int, int> syntaxChanged;
     // A view should scroll the cursor into view.
-    cutefish::base::Signal<> revealCursor;
-    cutefish::base::Signal<> loaded;
-    cutefish::base::Signal<> saved;
+    dot::base::Signal<> revealCursor;
+    dot::base::Signal<> loaded;
+    dot::base::Signal<> saved;
 
 private:
     void applyStep(const EditStep &step, bool reverse);
@@ -312,24 +312,24 @@ private:
     int m_matchCount = 0;
     int m_matchIndex = 0;
     bool m_wrapped = false;
-    cutefish::base::Timer m_matchTimer;
+    dot::base::Timer m_matchTimer;
 
     SyntaxStates m_states;
     int m_highlightTarget = 0;
-    cutefish::base::Timer m_highlightTimer;
+    dot::base::Timer m_highlightTimer;
 
-    cutefish::base::FileWatch m_watch;
+    dot::base::FileWatch m_watch;
     std::string m_watchedFile;
     // What the buffer started from: the file as loaded, saved or kept over.
     DiskStamp m_diskStamp;
     // A newer file the ChangedOnDisk notice was raised for.
     DiskStamp m_changedStamp;
-    cutefish::base::Timer m_diskCheckTimer;
+    dot::base::Timer m_diskCheckTimer;
 
-    cutefish::base::Job m_loadJob;
+    dot::base::Job m_loadJob;
     std::shared_ptr<std::atomic<int>> m_loadProgressShared;
     std::shared_ptr<std::atomic<bool>> m_loadCancel;
-    cutefish::base::Timer m_progressTimer;
+    dot::base::Timer m_progressTimer;
     // A reload keeps the cursor and scroll position.
     bool m_reloading = false;
     TextPosition m_reloadCursor;

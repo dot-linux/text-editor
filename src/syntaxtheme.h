@@ -12,20 +12,20 @@
 // variant that follow the system appearance.
 struct SyntaxTheme
 {
-    cutefish::ui::Color background;
-    cutefish::ui::Color text;
-    cutefish::ui::Color gutterText;
-    cutefish::ui::Color currentLine;
-    cutefish::ui::Color selection;
-    cutefish::ui::Color match;
-    cutefish::ui::Color currentMatch;
-    cutefish::ui::Color bracket;
-    cutefish::ui::Color whitespace;
-    cutefish::ui::Color styles[int(SyntaxStyle::Count)];
+    dot::ui::Color background;
+    dot::ui::Color text;
+    dot::ui::Color gutterText;
+    dot::ui::Color currentLine;
+    dot::ui::Color selection;
+    dot::ui::Color match;
+    dot::ui::Color currentMatch;
+    dot::ui::Color bracket;
+    dot::ui::Color whitespace;
+    dot::ui::Color styles[int(SyntaxStyle::Count)];
 
-    static SyntaxTheme theme(bool dark, cutefish::ui::Color accent);
+    static SyntaxTheme theme(bool dark, dot::ui::Color accent);
     // The background the theme gives the text area, which the window takes.
-    static cutefish::ui::Color windowBackground(bool dark);
+    static dot::ui::Color windowBackground(bool dark);
 };
 
 #endif
