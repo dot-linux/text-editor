@@ -5,8 +5,6 @@ configuration file or a note. It has tabs, find and replace, encoding
 detection and syntax highlighting for common languages, and is not meant to
 replace a code editor.
 
-<img src="screenshots/text-editor.png" alt="Text Editor" width="945">
-
 ## Dependencies
 
 dot-toolkit, ICU and PCRE2; GoogleTest for the tests.
